@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+todo-backend/node_modules/
+todo-frontend/node_modules/
+
+# Environment variables
+.env
+
+# Build files
+build/
+dist/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
